@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.out
+archiver
+archiver_lzw
+archiver_qoz
+
+# Object files
+*.o
+*.obj
+
+# Test archives
+*.arc
+*.qoz
+
+# Editor stuff
+.vscode/
+.idea/
+*.swp
+.DS_Store
